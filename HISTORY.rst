@@ -7,6 +7,7 @@ History
 
 Added
 ^^^^^
+- Added a dummy dummy_file.py (PR #8)
 
 Changed
 ^^^^^^^
